@@ -88,8 +88,6 @@ export const CERTIFICATE_SLOTS = [
 ];
 
 export const PROFESSIONAL_BRANDS = [
-  { id: "shills", name: "Shills Professional" },
-  { id: "alga", name: "Alga Apothecary" },
   { id: "lotus", name: "Lotus Professional" },
   { id: "loreal", name: "L'Oréal Professionnel" },
   { id: "wella", name: "Wella Professionals" },
